@@ -56,7 +56,7 @@ function App() {
           </div>
         </div>
         <p className="mt-6 text-center text-gray-500 text-sm">
-          Built with Vite, React, Docker, and Tailwind CSS
+          Built with Vite, React, aaDocker, and Tailwind CSS
         </p>
       </div>
     </div>
